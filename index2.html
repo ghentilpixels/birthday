@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Mom ❤️</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+            color: #fff;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* Navbar */
+        nav {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .hero h1 {
+            font-size: 3em;
+            animation: fadeIn 2s ease-in-out;
+        }
+        .hero p {
+            font-size: 1.4em;
+            max-width: 700px;
+            margin: 20px auto;
+            animation: fadeIn 3s ease-in-out;
+        }
+
+        /* Slideshow Section */
+        .slideshow {
+            position: relative;
+            max-width: 800px;
+            margin: 50px auto;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        .slides {
+            display: none;
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+        }
+        .fade {
+            animation: fadeEffect 1.5s;
+        }
+        @keyframes fadeEffect {
+            from {opacity: 0.4;}
+            to {opacity: 1;}
+        }
+
+        /* Friends Wishes */
+        .wishes {
+            padding: 50px 20px;
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        .wishes h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .wish-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Balloons Animation */
+        .balloons {
+            position: fixed;
+            bottom: -150px;
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            animation: floatUp 12s linear infinite;
+            pointer-events: none;
+        }
+        .balloon {
+            width: 60px;
+            height: 80px;
+            background-color: pink;
+            border-radius: 50% 50% 45% 45%;
+            position: relative;
+        }
+        .balloon:before {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            width: 2px;
+            height: 20px;
+            background: white;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+        @keyframes floatUp {
+            from {transform: translateY(0);}
+            to {transform: translateY(-120vh);}
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Background Music -->
+    <audio autoplay loop>
+        <source src="https://www.bensound.com/bensound-music/bensound-sunny.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Navbar -->
+    <nav>
+        <div><strong>💖 Happy Birthday Mom 💖</strong></div>
+        <div>
+            <a href="#hero">Home</a>
+            <a href="#slideshow">Gallery</a>
+            <a href="#wishes">Wishes</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <h1>🎉 Happy Birthday, Mom! 🎂</h1>
+        <p>
+            Dear Mom,  
+            You are my biggest inspiration, my safe place, and my greatest blessing.  
+            On your special day, I wish you endless joy, laughter, and love.  
+            Thank you for being sweet always — even when you’re a little annoying 😉❤️.  
+            I love you beyond words!
+        </p>
+    </section>
+
+    <!-- Slideshow Section -->
+    <section id="slideshow">
+        <div class="slideshow">
+            <img class="slides fade" src="/img/IMG_0021.JPG" alt="Mom smiling">
+            <img class="slides fade" src="/img/IMG_0023.JPG" alt="Mom at an event">
+            <img class="slides fade" src="/img/IMG_0024.JPG" alt="Mom with family">
+            <img class="slides fade" src="/img/IMG_0032.JPG" alt="Mom on vacation">
+            <img class="slides fade" src="/img/IMG_0038.JPG" alt="Mom cooking">
+            <img class="slides fade" src="/img/IMG_0039.JPG" alt="Mom laughing">
+        </div>
+    </section>
+
+    <!-- Friends' Wishes -->
+    <section class="wishes" id="wishes">
+        <h2>💌 Wishes from Your Friends 💌</h2>
+        <div class="wish-cards">
+            <div class="card">"Happy birthday, Auntie! May your day be filled with smiles and blessings." — Ama</div>
+            <div class="card">"Wishing you health, happiness, and lots of cake! You deserve the best." — Kwame</div>
+            <div class="card">"To the sweetest mom I know, may your day be as beautiful as your heart." — Esi</div>
+            <div class="card">"Thank you for your kindness and love. Have a magical birthday!" — Kofi</div>
+            <div class="card">"Another year, another reason to celebrate your amazing life. Cheers!" — Akua</div>
+        </div>
+    </section>
+
+    <!-- Balloons -->
+    <div class="balloons">
+        <div class="balloon" style="background-color: #ff6f91;"></div>
+        <div class="balloon" style="background-color: #ff9671;"></div>
+        <div class="balloon" style="background-color: #ffc75f;"></div>
+        <div class="balloon" style="background-color: #f9f871;"></div>
+    </div>
+
+    <!-- Slideshow Script -->
+    <script>
+        let slideIndex = 0;
+        showSlides();
+        function showSlides() {
+            let slides = document.getElementsByClassName("slides");
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            slideIndex++;
+            if (slideIndex > slides.length) {slideIndex = 1}
+            slides[slideIndex-1].style.display = "block";
+            setTimeout(showSlides, 3000); // Change image every 3 seconds
+        }
+    </script>
+
+</body>
+</html>
